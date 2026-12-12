@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Zero Trace</string>
+    <string name="tagline">Decentralized Encrypted P2P Messenger</string>
+    <string name="welcome_title">Direct. Encrypted. Local.</string>
+    <string name="welcome_subtitle">Peer-to-peer messaging with zero central servers, no mandatory accounts, and local-only encrypted storage.</string>
+    <string name="offline_policy_notice">Recipient is offline. Message is encrypted and stored on this device only, and will retry direct delivery when they are reachable.</string>
+    <string name="nat_limitation_notice">Direct P2P connection could not be established. Restrictive NAT, firewalls, or symmetric carrier networks can block direct links without a relay.</string>
+    <string name="metadata_disclosure">Zero Trace encrypts message payloads end-to-end and uses no central servers. However, peers, bootstrap nodes, Wi-Fi operators, and ISPs may still observe IP addresses, timing, and packet sizes. No messenger guarantees complete anonymity.</string>
+    <string name="destructive_wipe_warning">Deleting local data or uninstalling Zero Trace permanently destroys your cryptographic identity and message history. There is no cloud backup or recovery.</string>
+</resources>
